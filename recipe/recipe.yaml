@@ -1,6 +1,6 @@
 context:
   name: gmime
-  version: "3.2.15"
+  version: "3.2.16"
 
 package:
   name: ${{ name|lower }}
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://github.com/jstedfast/gmime/releases/download/${{ version }}/gmime-${{ version }}.tar.xz
-  sha256: 84cd2a481a27970ec39b5c95f72db026722904a2ccf3fdbd57b280cf2d02b5c4
+  sha256: c633b79e4375f274ae4dfb19a7c7a1a8d687ebd502de39ee3521052068195342
 
 build:
-  number: 4
+  number: 0
   skip: win
   script: |
     ./configure --prefix=$PREFIX --libdir=${PREFIX}/lib --build=${BUILD} --host=${HOST} LIBS="-liconv"
